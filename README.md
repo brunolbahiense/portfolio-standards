@@ -10,7 +10,8 @@ conventions/
 │                                    #   i18n, critérios de "pronto para portfólio"
 ├── project-structure.md             # estrutura de pastas por tipo de projeto
 └── stacks/
-    └── nextjs-styled-components.md  # convenções da stack Next.js (do tomatracker)
+    ├── nextjs-styled-components.md      # convenções da stack Next.js (do tomatracker)
+    └── react-vite-styled-components.md  # convenções da stack React SPA (Vite, sem TS)
 templates/
 └── README-template.md               # formato de README dos projetos
 skill/
